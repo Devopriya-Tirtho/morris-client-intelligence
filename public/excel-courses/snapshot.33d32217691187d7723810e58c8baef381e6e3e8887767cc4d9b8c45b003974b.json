@@ -1,0 +1,398 @@
+{
+  "surface": "dashboard",
+  "title": "Excel course performance",
+  "status": "reviewed",
+  "generatedAt": "2026-12-01T21:18:59+00:00",
+  "buildStatus": "complete",
+  "filters": [],
+  "queries": {
+    "excel-events": {
+      "rows": [
+        {
+          "date": "2025-08-19",
+          "level": 1,
+          "location": "Saskatoon",
+          "registrations": 15,
+          "source": "Eventbrite"
+        },
+        {
+          "date": "2025-08-20",
+          "level": 2,
+          "location": "Saskatoon",
+          "registrations": 10,
+          "source": "Eventbrite"
+        },
+        {
+          "date": "2025-09-23",
+          "level": 1,
+          "location": "Saskatoon",
+          "registrations": 16,
+          "source": "Eventbrite"
+        },
+        {
+          "date": "2025-09-24",
+          "level": 2,
+          "location": "Saskatoon",
+          "registrations": 13,
+          "source": "Eventbrite"
+        },
+        {
+          "date": "2025-10-21",
+          "level": 1,
+          "location": "Saskatoon",
+          "registrations": 16,
+          "source": "Eventbrite"
+        },
+        {
+          "date": "2025-10-22",
+          "level": 2,
+          "location": "Saskatoon",
+          "registrations": 16,
+          "source": "Eventbrite"
+        },
+        {
+          "date": "2025-11-25",
+          "level": 1,
+          "location": "Saskatoon",
+          "registrations": 15,
+          "source": "Eventbrite"
+        },
+        {
+          "date": "2025-11-26",
+          "level": 2,
+          "location": "Saskatoon",
+          "registrations": 16,
+          "source": "Eventbrite"
+        },
+        {
+          "date": "2025-12-09",
+          "level": 1,
+          "location": "Saskatoon",
+          "registrations": 13,
+          "source": "Eventbrite"
+        },
+        {
+          "date": "2025-12-10",
+          "level": 2,
+          "location": "Saskatoon",
+          "registrations": 15,
+          "source": "Eventbrite"
+        },
+        {
+          "date": "2025-12-11",
+          "level": 3,
+          "location": "Saskatoon",
+          "registrations": 16,
+          "source": "Eventbrite"
+        },
+        {
+          "date": "2026-01-21",
+          "level": 1,
+          "location": "Saskatoon",
+          "registrations": 4,
+          "source": "Eventbrite"
+        },
+        {
+          "date": "2026-01-22",
+          "level": 2,
+          "location": "Saskatoon",
+          "registrations": 4,
+          "source": "Eventbrite"
+        },
+        {
+          "date": "2026-02-18",
+          "level": 1,
+          "location": "Saskatoon",
+          "registrations": 10,
+          "source": "Eventbrite"
+        },
+        {
+          "date": "2026-02-19",
+          "level": 2,
+          "location": "Saskatoon",
+          "registrations": 11,
+          "source": "Eventbrite"
+        },
+        {
+          "date": "2026-03-16",
+          "level": 1,
+          "location": "Saskatoon",
+          "registrations": 15,
+          "source": "Eventbrite"
+        },
+        {
+          "date": "2026-03-17",
+          "level": 2,
+          "location": "Saskatoon",
+          "registrations": 15,
+          "source": "Eventbrite"
+        },
+        {
+          "date": "2026-03-24",
+          "level": 1,
+          "location": "Virtual",
+          "registrations": 3,
+          "source": "Eventbrite"
+        },
+        {
+          "date": "2026-03-26",
+          "level": 2,
+          "location": "Virtual",
+          "registrations": 6,
+          "source": "Eventbrite"
+        },
+        {
+          "date": "2026-04-07",
+          "level": 1,
+          "location": "Saskatoon",
+          "registrations": 16,
+          "source": "Eventbrite"
+        },
+        {
+          "date": "2026-04-08",
+          "level": 2,
+          "location": "Saskatoon",
+          "registrations": 13,
+          "source": "Eventbrite"
+        },
+        {
+          "date": "2026-04-09",
+          "level": 3,
+          "location": "Saskatoon",
+          "registrations": 14,
+          "source": "Eventbrite"
+        },
+        {
+          "date": "2026-04-16",
+          "level": 1,
+          "location": "Virtual",
+          "registrations": 6,
+          "source": "Eventbrite"
+        },
+        {
+          "date": "2026-04-17",
+          "level": 2,
+          "location": "Virtual",
+          "registrations": 4,
+          "source": "Eventbrite"
+        },
+        {
+          "date": "2026-05-05",
+          "level": 1,
+          "location": "Saskatoon",
+          "registrations": 5,
+          "source": "Eventbrite"
+        },
+        {
+          "date": "2026-05-06",
+          "level": 2,
+          "location": "Saskatoon",
+          "registrations": 6,
+          "source": "Eventbrite"
+        },
+        {
+          "date": "2026-05-12",
+          "level": 4,
+          "location": "Saskatoon",
+          "registrations": 1,
+          "source": "Eventbrite"
+        },
+        {
+          "date": "2026-05-21",
+          "level": 1,
+          "location": "Virtual",
+          "registrations": 1,
+          "source": "Eventbrite"
+        },
+        {
+          "date": "2026-05-22",
+          "level": 2,
+          "location": "Virtual",
+          "registrations": 1,
+          "source": "Eventbrite"
+        },
+        {
+          "date": "2026-06-01",
+          "level": 1,
+          "location": "Saskatoon",
+          "registrations": 2,
+          "source": "Eventbrite"
+        },
+        {
+          "date": "2026-06-02",
+          "level": 2,
+          "location": "Saskatoon",
+          "registrations": 2,
+          "source": "Eventbrite"
+        },
+        {
+          "date": "2026-06-03",
+          "level": 3,
+          "location": "Saskatoon",
+          "registrations": 5,
+          "source": "Eventbrite"
+        },
+        {
+          "date": "2026-06-26",
+          "level": 4,
+          "location": "Saskatoon",
+          "registrations": 0,
+          "source": "Eventbrite"
+        },
+        {
+          "date": "2026-07-07",
+          "level": 1,
+          "location": "Virtual",
+          "registrations": 0,
+          "source": "Eventbrite"
+        },
+        {
+          "date": "2026-07-08",
+          "level": 1,
+          "location": "Virtual",
+          "registrations": 0,
+          "source": "Eventbrite"
+        },
+        {
+          "date": "2026-07-14",
+          "level": 1,
+          "location": "Saskatoon",
+          "registrations": 17,
+          "source": "Eventbrite"
+        },
+        {
+          "date": "2026-07-15",
+          "level": 2,
+          "location": "Saskatoon",
+          "registrations": 15,
+          "source": "Eventbrite"
+        },
+        {
+          "date": "2026-08-18",
+          "level": 1,
+          "location": "Saskatoon",
+          "registrations": 4,
+          "source": "Event Intelligence"
+        },
+        {
+          "date": "2026-08-19",
+          "level": 2,
+          "location": "Saskatoon",
+          "registrations": 3,
+          "source": "Event Intelligence"
+        },
+        {
+          "date": "2026-08-20",
+          "level": 3,
+          "location": "Saskatoon",
+          "registrations": 4,
+          "source": "Event Intelligence"
+        },
+        {
+          "date": "2026-09-09",
+          "level": 1,
+          "location": "Saskatoon",
+          "registrations": 2,
+          "source": "Event Intelligence"
+        },
+        {
+          "date": "2026-09-10",
+          "level": 2,
+          "location": "Saskatoon",
+          "registrations": 1,
+          "source": "Event Intelligence"
+        },
+        {
+          "date": "2026-10-14",
+          "level": 1,
+          "location": "Saskatoon",
+          "registrations": 10,
+          "source": "Event Intelligence"
+        },
+        {
+          "date": "2026-10-15",
+          "level": 2,
+          "location": "Saskatoon",
+          "registrations": 5,
+          "source": "Event Intelligence"
+        },
+        {
+          "date": "2026-11-17",
+          "level": 1,
+          "location": "Virtual",
+          "registrations": 4,
+          "source": "Event Intelligence"
+        },
+        {
+          "date": "2026-11-18",
+          "level": 2,
+          "location": "Virtual",
+          "registrations": 7,
+          "source": "Event Intelligence"
+        },
+        {
+          "date": "2026-11-20",
+          "level": 3,
+          "location": "Saskatoon",
+          "registrations": 5,
+          "source": "Event Intelligence"
+        }
+      ],
+      "source": {
+        "label": "Eventbrite and Event Intelligence workshop exports",
+        "files": [
+          "Eventbrite Cross-Event Sales, Sheet 1",
+          "Workshop Performance Report",
+          "Attendee Roster (aggregate reconciliation)"
+        ],
+        "coverage": {
+          "start": "2025-08-19",
+          "end": "2026-11-20"
+        },
+        "freshness": "2026-12-01",
+        "filters": [
+          "Microsoft Excel courses only. Calendar month uses the local event start date."
+        ],
+        "metricDefinitions": [
+          {
+            "label": "Registrations",
+            "definition": "One seat for one listed session. Eventbrite tickets include paid and complimentary entries. The new platform uses Registrations / Seats for active events."
+          },
+          {
+            "label": "Registrations per event",
+            "definition": "Total registrations divided by the number of listed sessions in the period. Zero-registration sessions count in the denominator."
+          },
+          {
+            "label": "After / before ratio",
+            "definition": "Later-period value divided by earlier-period value on the selected basis. May is shown separately unless explicitly included."
+          },
+          {
+            "label": "Top event",
+            "definition": "The session with the most registrations in the selected scope. Equal totals share a rank."
+          }
+        ],
+        "evidenceFlow": [
+          {
+            "title": "Eventbrite",
+            "detail": "Select dated Excel Level 1–4 course occurrences. Use Tickets sold including complimentary tickets. Remove recurring-series subtotal rows and consolidate repeated empty listings for the same date, level and delivery."
+          },
+          {
+            "title": "Event Intelligence",
+            "detail": "From 2026-08-18, use the active Workshop Performance Report session as the source. Its seat count includes migrated tickets. The old November listings had zero tickets and the report supplies the final dates and format."
+          },
+          {
+            "title": "Roster check",
+            "detail": "Compare active roster counts with new-platform registrations by Excel level and delivery format. The roster has no session dates, so it can only validate grouped totals."
+          }
+        ]
+      },
+      "methods": [
+        {
+          "language": "Method",
+          "code": "One row per local event date, Excel level and delivery. Sum registrations for monthly totals. Normalize the May comparison by sessions or calendar months when selected. Rank sessions by registrations, retaining ties."
+        }
+      ]
+    }
+  },
+  "id": "dashboard:b1dcd4c4-7f53-4f0d-a360-599d4303e3ba"
+}
